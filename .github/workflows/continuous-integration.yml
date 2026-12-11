@@ -56,7 +56,7 @@ jobs:
         uses: Swatinem/rust-cache@v1
 
       - name: Install Nextest
-        uses: taiki-e/install-action@nextest
+        uses: taiki-e/install-action@51c268ee29348c1f87ff4ce6500d09caad05a999 # nextest
 
       - name: Run Tests
         run: cargo nextest run
